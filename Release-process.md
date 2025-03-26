@@ -1,10 +1,7 @@
 ## Release
 
 1. Update CHANGELOG.adoc and add new release notes
-1. Change version in `package.json`
-1. Run `npm install --package-lock-only` to persist the changes to `package-lock.json`
-1. Change version in `Cargo.toml`
-1. Run `cargo update -p tree-sitter-pkl` to persist the changes to `Cargo.lock`
+1. Run `tree-sitter version <version>` to update the version in all relevant places
 1. Submit PR and merge. Commit message:
    ```
    git commit -m "Prepare <version> release"
