@@ -10,9 +10,9 @@
    ```
    git checkout main
    git pull upstream main
-   git tag -a <VERSION> -m "Release version <VERSION>"
+   git tag -a v<VERSION> -m "Release version <VERSION>"
    ```
 1. Push to upstream
    ```
-   git push upstream refs/tags/<VERSION>
+   git push upstream refs/tags/v<VERSION>
    ```
