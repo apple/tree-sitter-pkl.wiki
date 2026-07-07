@@ -1,7 +1,7 @@
 ## Release
 
 1. Update CHANGELOG.adoc and add new release notes
-1. Run `tree-sitter version <version>` to update the version in all relevant places
+1. Run `tree-sitter version <version> && npm run generate` to update the version in all relevant places
 1. Submit PR and merge. Commit message:
    ```
    git commit -m "Prepare <version> release"
